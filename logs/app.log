@@ -1,0 +1,76 @@
+2026-04-15 10:02:12 [main] INFO  Main:10 - Lab11 logging demo эхэллээ
+2026-04-15 10:02:12 [main] FATAL Main:31 - Критик тохиргоо дутуу байна: BANK_REGION environment variable тохируулагдаагүй
+2026-04-15 10:02:13 [main] TRACE BankAccount:11 - BankAccount() руу орж байна. initialBalance=1000.0
+2026-04-15 10:02:13 [main] INFO  BankAccount:18 - Банкны данс үүслээ. Үлдэгдэл=1000.0
+2026-04-15 10:02:13 [main] TRACE BankAccount:19 - BankAccount()-оос гарч байна
+2026-04-15 10:02:14 [main] TRACE BankAccount:23 - deposit() руу орж байна. amount=250.0
+2026-04-15 10:02:14 [main] DEBUG BankAccount:28 - Орлого хийхийн өмнөх үлдэгдэл: 1000.0
+2026-04-15 10:02:14 [main] DEBUG BankAccount:30 - Орлого хийсний дараах үлдэгдэл: 1250.0
+2026-04-15 10:02:14 [main] INFO  BankAccount:31 - 250.0 төгрөгийн орлого хийгдлээ. Шинэ үлдэгдэл=1250.0
+2026-04-15 10:02:14 [main] TRACE BankAccount:32 - deposit()-оос гарч байна
+2026-04-15 10:02:16 [main] WARN  BankAccount:23 - Буруу орлого хийх оролдлого: -50.0 дүн 0-ээс их байх ёстой
+2026-04-15 10:02:17 [main] DEBUG BankAccount:41 - Зарлага хийхийн өмнөх үлдэгдэл: 1250.0
+2026-04-15 10:02:17 [main] DEBUG BankAccount:49 - Зарлага хийсний дараах үлдэгдэл: 1130.0
+2026-04-15 10:02:17 [main] INFO  BankAccount:50 - 120.0 төгрөгийн зарлага хийгдлээ. Шинэ үлдэгдэл=1130.0
+2026-04-15 10:02:18 [main] DEBUG BankAccount:41 - Зарлага хийхийн өмнөх үлдэгдэл: 1130.0
+2026-04-15 10:02:18 [main] ERROR BankAccount:43 - Зарлага цуцлагдлаа: 5000.0 дүн нь одоогийн үлдэгдэл 1130.0-ээс их байна
+2026-04-15 10:02:19 [main] DEBUG BankAccount:58 - Одоогийн үлдэгдэл асуугдлаа: 1130.0
+2026-04-15 10:02:20 [main] TRACE Customer:18 - getDomain() руу орж байна. customer=B***t
+2026-04-15 10:02:20 [main] DEBUG Customer:21 - getDomain() дуудагдлаа. email=ba***@example.com
+2026-04-15 10:02:20 [main] INFO  Customer:35 - customer=B***t дээр email domain=EXAMPLE.COM гэж тодорхойлогдлоо
+2026-04-15 10:02:20 [main] TRACE Customer:36 - getDomain()-оос domain=EXAMPLE.COM утгатай гарч байна
+2026-04-15 10:02:20 [main] WARN  Customer:24 - customer=S***a дээр email null эсвэл хоосон байна. UNKNOWN буцаана
+2026-04-15 10:02:21 [main] WARN  Customer:31 - customer=B***d дээр email буруу форматтай байна: in***
+2026-04-15 10:02:21 [main] INFO  Main:25 - Lab11 logging demo дууслаа
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] INFO  Main:10 - Lab11 logging demo эхэллээ
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] FATAL Main:35 - Критик тохиргоо дутуу байна: BANK_REGION environment variable тохируулагдаагүй
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:11 - BankAccount() руу орж байна. initialBalance=1000.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] INFO  BankAccount:18 - Банкны данс үүслээ. Үлдэгдэл=1000.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:19 - BankAccount()-оос гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:23 - deposit() руу орж байна. amount=250.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG BankAccount:30 - Орлого хийхийн өмнөх үлдэгдэл: 1000.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG BankAccount:32 - Орлого хийсний дараах үлдэгдэл: 1250.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] INFO  BankAccount:33 - 250.0 төгрөгийн орлого хийгдлээ. Шинэ үлдэгдэл=1250.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:34 - deposit()-оос гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:23 - deposit() руу орж байна. amount=-50.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] WARN  BankAccount:25 - Буруу орлого хийх оролдлого: -50.0 дүн 0-ээс их байх ёстой
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:26 - deposit()-оос өөрчлөлтгүй гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:38 - withdraw() руу орж байна. amount=120.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG BankAccount:45 - Зарлага хийхийн өмнөх үлдэгдэл: 1250.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG BankAccount:53 - Зарлага хийсний дараах үлдэгдэл: 1130.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] INFO  BankAccount:54 - 120.0 төгрөгийн зарлага хийгдлээ. Шинэ үлдэгдэл=1130.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:55 - withdraw()-оос result=true утгатай гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:38 - withdraw() руу орж байна. amount=5000.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG BankAccount:45 - Зарлага хийхийн өмнөх үлдэгдэл: 1130.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] ERROR BankAccount:47 - Зарлага цуцлагдлаа: 5000.0 дүн нь одоогийн үлдэгдэл 1130.0-ээс их байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:48 - withdraw()-оос result=false утгатай гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:60 - getBalance() руу орж байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG BankAccount:61 - Одоогийн үлдэгдэл асуугдлаа: 1130.0
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE BankAccount:62 - getBalance()-оос balance=1130.0 утгатай гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:13 - Customer() руу орж байна. name=B***t, email=ba***@example.com
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG Customer:16 - Customer объект үүслээ. name=B***t, email=ba***@example.com
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:17 - Customer()-оос гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:13 - Customer() руу орж байна. name=S***a, email=***
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG Customer:16 - Customer объект үүслээ. name=S***a, email=***
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:17 - Customer()-оос гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:13 - Customer() руу орж байна. name=B***d, email=***
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG Customer:16 - Customer объект үүслээ. name=B***d, email=***
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:17 - Customer()-оос гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:21 - getDomain() руу орж байна. customer=B***t
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG Customer:22 - getDomain() дуудагдлаа. email=ba***@example.com
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG Customer:31 - customer=B***t дээр @ тэмдгийн байрлал=3
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] INFO  Customer:39 - customer=B***t дээр email domain=EXAMPLE.COM гэж тодорхойлогдлоо
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:40 - getDomain()-оос domain=EXAMPLE.COM утгатай гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] INFO  Main:25 - Хэвийн customer-ийн domain=EXAMPLE.COM
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:21 - getDomain() руу орж байна. customer=S***a
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG Customer:22 - getDomain() дуудагдлаа. email=***
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] WARN  Customer:25 - customer=S***a дээр email null эсвэл хоосон байна. UNKNOWN буцаана
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:26 - getDomain()-оос domain=UNKNOWN утгатай гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] INFO  Main:26 - Null email-тэй customer-ийн domain=UNKNOWN
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:21 - getDomain() руу орж байна. customer=B***d
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG Customer:22 - getDomain() дуудагдлаа. email=***
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] DEBUG Customer:31 - customer=B***d дээр @ тэмдгийн байрлал=-1
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] WARN  Customer:33 - customer=B***d дээр email буруу форматтай байна: ***
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] TRACE Customer:34 - getDomain()-оос domain=UNKNOWN утгатай гарч байна
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] INFO  Main:27 - Буруу email-тэй customer-ийн domain=UNKNOWN
+2026-04-22 10:42:33 [com.example.lab11.Main.main()] INFO  Main:29 - Lab11 logging demo дууслаа
